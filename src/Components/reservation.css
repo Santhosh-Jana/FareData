@@ -1,0 +1,166 @@
+
+.ReservationList {
+  margin-left: 220px;
+  height: 100vh;
+  background-color: #f5f2f2;
+}
+.topbar {
+  background-color: #ffff;
+}
+
+.topbar img {
+  width: 22px;
+  padding: 8px;
+}
+
+.res-list-box {
+  background-color: white;
+  margin: 10px 4px 20px 20px;
+  height: 570px;
+}
+
+.res-list-box h4 {
+  font-weight: 300;
+  font-size: 16px;
+  padding: 5px 0px 5px 10px;
+  border-bottom: 0.5px solid rgb(219, 214, 214);
+}
+
+.search {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 10px 0px 10px;
+}
+
+.search button {
+  padding: 6px 15px;
+  background-color: rgba(13, 178, 159, 0.76);
+  border-color: transparent;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.search input {
+  border: 1px solid rgb(219, 214, 214);
+  border-radius: 2px;
+  margin-left: 800px;
+  padding-left: 20px;
+
+
+}
+
+
+
+
+
+.usertabledata {
+  margin: 15px 10px;
+  width: 98%;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.usertabledata table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.usertabledata thead {
+  background: #f8f8f8;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.usertabledata th {
+  padding: 10px 16px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.usertabledata td {
+  padding: 10px 16px;
+  color: #555;
+  font-size: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.usertabledata tr:hover {
+  background-color: #f9fafb;
+  transition: 0.2s ease-in-out;
+}
+
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-buttons button {
+  border: none;
+  padding: 3px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+  color: #ad7777;
+  transition: 0.2s ease-in-out;
+}
+
+.edit:hover {
+  color: #072700;
+  background-color: #00fc22a1;
+  transform: translatey(-4px);
+
+}
+
+.delete:hover {
+  color: rgb(0, 0, 0);
+  background-color: rgba(194, 0, 0, 0.589);
+  transform: translatey(-4px);
+}
+
+
+
+
+
+.nav-buttons {
+
+  display: flex;
+  justify-content: space-evenly;
+  width: 300px;
+  margin-left: 750px;
+  
+}
+
+.nav-btn {
+  padding: 6px 10px;
+  background: #ffffff;
+  color: #696969;
+  border: 1px solid rgb(221, 212, 212);
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+  background: #e6e1e1;
+  transform: translateY(-2px);
+}
+
+.nav-btn .arrow {
+  transition: transform 0.2s ease;
+}
+
+.nav-btn.next:hover .arrow {
+  transform: translateX(6px);
+}
+
+.nav-btn.prev:hover .arrow {
+  transform: translateX(-6px);
+}

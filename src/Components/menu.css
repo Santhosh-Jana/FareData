@@ -1,0 +1,75 @@
+
+.sidebar {
+  width: 220px;
+  background-color: #2f3e75;
+  height: 100vh;
+  color: rgb(184, 175, 175);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  padding: 7px;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: rgb(248, 247, 247);
+  color: black;
+  text-align: center;
+  border-right: 1px solid rgba(201, 193, 193, 0.644);
+
+}
+
+.logo-green {
+  color: #58b947;
+}
+
+.logo-red {
+  color: #d93025;
+}
+.menu h5{
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 20px;
+    color: rgb(189, 182, 182);
+}
+.menu {
+  flex-grow: 1;
+  padding-top: 10px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.menu ul{
+    margin-top: 5px;
+}
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+}
+
+.menu li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-left: 4px solid #85dbeb;
+  padding-left: 16px;
+}
+
+img {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+
+
+
+
